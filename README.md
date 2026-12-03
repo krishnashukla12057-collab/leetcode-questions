@@ -87,6 +87,7 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0020-valid-parentheses) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1544-make-the-string-great](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1544-make-the-string-great) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1957-delete-characters-to-make-fancy-string) |
@@ -108,6 +109,11 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0020-valid-parentheses) |
 | [1544-make-the-string-great](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1544-make-the-string-great) |
 | [3174-clear-digits](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3174-clear-digits) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
