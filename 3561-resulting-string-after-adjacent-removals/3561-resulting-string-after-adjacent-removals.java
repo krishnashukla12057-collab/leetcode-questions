@@ -1,16 +1,15 @@
 class Solution {
     public String resultingString(String s) {
-        StringBuilder sb = new StringBuilder();
-        for(int i = 0; i < s.length(); i++) {
-            sb.append(s.charAt(i));
-            int n = sb.length();
-            if(n >= 2) {
-                char a = sb.charAt(n-1);
-                char b = sb.charAt(n-2);
-                if(Math.abs(a-b) == 1 || Math.abs(a-b) == 25) {
-                    sb.delete(n-2, n);
+        StringBuilder sb=new StringBuilder();
+        for(char ch:s.toCharArray()){
+            if(sb.length()>=1){
+                int diff=Math.abs(ch-sb.charAt(sb.length()-1));
+                if(diff==1 || diff==25){
+                    sb.deleteCharAt(sb.length()-1);
+                    continue;
                 }
             }
+            sb.append(ch);
         }
         return sb.toString();
     }
