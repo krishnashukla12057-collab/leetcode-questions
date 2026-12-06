@@ -80,6 +80,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0771-jewels-and-stones](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0771-jewels-and-stones) |
 | [1748-sum-of-unique-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1748-sum-of-unique-elements) |
 ## Counting
 |  |
@@ -90,6 +91,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0020-valid-parentheses) |
+| [0771-jewels-and-stones](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/0771-jewels-and-stones) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1544-make-the-string-great](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1544-make-the-string-great) |
