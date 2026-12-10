@@ -14,6 +14,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3364-minimum-positive-sum-subarray](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3467-transform-array-by-parity](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3467-transform-array-by-parity) |
+| [3875-construct-uniform-parity-array-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -50,6 +51,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1903-largest-odd-number-in-string) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3360-stone-removal-game) |
+| [3875-construct-uniform-parity-array-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Dynamic Programming
 |  |
 | ------- |
