@@ -48,6 +48,7 @@
 | [1025-divisor-game](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1025-divisor-game) |
 | [1903-largest-odd-number-in-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1903-largest-odd-number-in-string) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3360-stone-removal-game](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3360-stone-removal-game) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -81,6 +82,7 @@
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3174-clear-digits](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3174-clear-digits) |
+| [3360-stone-removal-game](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Table
 |  |
