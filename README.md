@@ -15,6 +15,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3364-minimum-positive-sum-subarray](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3467-transform-array-by-parity](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3467-transform-array-by-parity) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Two Pointers
 |  |
@@ -34,6 +35,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3467-transform-array-by-parity](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3467-transform-array-by-parity) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Linked List
 |  |
 | ------- |
@@ -54,6 +56,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1903-largest-odd-number-in-string) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3360-stone-removal-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Dynamic Programming
 |  |
@@ -123,6 +126,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1903-largest-odd-number-in-string) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting Sort
 |  |
 | ------- |
