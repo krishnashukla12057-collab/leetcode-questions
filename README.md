@@ -16,6 +16,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3467-transform-array-by-parity](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3467-transform-array-by-parity) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Two Pointers
 |  |
@@ -62,6 +63,7 @@
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1025-divisor-game) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Brainteaser
 |  |
 | ------- |
