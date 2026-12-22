@@ -111,6 +111,7 @@
 | ------- |
 | [1748-sum-of-unique-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1748-sum-of-unique-elements) |
 | [3467-transform-array-by-parity](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3467-transform-array-by-parity) |
+| [4006-count-valid-prefixes](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/4006-count-valid-prefixes) |
 ## String
 |  |
 | ------- |
@@ -127,6 +128,7 @@
 | [3174-clear-digits](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3174-clear-digits) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [4006-count-valid-prefixes](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/4006-count-valid-prefixes) |
 ## Greedy
 |  |
 | ------- |
