@@ -11,6 +11,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1748-sum-of-unique-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1748-sum-of-unique-elements) |
+| [1816-truncate-sentence](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1816-truncate-sentence) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -121,6 +122,7 @@
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1544-make-the-string-great](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1544-make-the-string-great) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1816-truncate-sentence](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1816-truncate-sentence) |
 | [1903-largest-odd-number-in-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1903-largest-odd-number-in-string) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/krishnashukla12057-collab/leetcode-questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
